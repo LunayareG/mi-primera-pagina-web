@@ -4,12 +4,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi primera página web</title>
+    <title>VOID YARE - AI Assistant</title>
+
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
-    <h1>¡Hola, mundo!</h1>
-    <p>Esta es mi primera página web, sean bienvenidos todos ustedes.</p>
+    <aside class="sidebar">
+        <div class="logo">✦ VOID YARE</div>
+
+        <button class="new-chat" onclick="newChat()">
+            + Nueva conversación
+        </button>
+
+        <p class="side-title">INTELIGENCIA ARTIFICIAL</p>
+        <p class="side-info">Asistente virtual v1.0</p>
+    </aside>
+
+    <main class="main">
+
+        <header>
+            <h2>VOID YARE</h2>
+            <span class="status">● En línea</span>
+        </header>
+
+        <section class="chat" id="chat">
+
+            <div class="welcome" id="welcome">
+                <h1>Hola, soy VOID YARE.</h1>
+
+                <p>
+                    Tu asistente virtual que te ayudara a con tús tareass.
+                    Pregúntame algo y estaré aquí para ayudarte.
+                </p>
+            </div>
+
+        </section>
+
+        <div class="input-area">
+
+            <div class="input-box">
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Escribe un mensaje..."
+                    autocomplete="off"
+                >
+
+                <button onclick="sendMessage()">
+                    Enviar ➤
+                </button>
+
+            </div>
+
+            <div class="footer">
+                VOID YARE AI · Asistente virtual
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
